@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Frontend Engineer · React · Next.js · TypeScript</h3>
+<h3 align="center">Frontend/Full-Stack · React · Next.js · TypeScript</h3>
 
 <p align="center">
   <a href="https://alisher-dev-seven.vercel.app/ru">
