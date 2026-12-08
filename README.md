@@ -1,10 +1,10 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090b,45:312e81,100:2563eb&text=ALISHER&fontColor=ffffff&fontSize=65&fontAlignY=38&desc=FRONTEND%20/Full-Stack%20Developer%20%7C%20PRODUCT%20BUILDER&descAlignY=58&descSize=15&animation=twinkling)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090b,45:312e81,100:2563eb&text=ALISHER&fontColor=ffffff&fontSize=65&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descAlignY=58&descSize=15&animation=twinkling)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Frontend/Full-Stack · React · Next.js · TypeScript</h3>
+<h3 align="center">Frontend Developer · React · Next.js · TypeScript</h3>
 
 <p align="center">
   <a href="https://alisher-dev-seven.vercel.app/ru">
