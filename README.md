@@ -1,7 +1,7 @@
 
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+full-stack+applications+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2500\&pause=800\&color=60A5FA\&center=true\&vCenter=true\&width=600\&lines=Building+digital+products+%F0%9F%9A%80;Crafting+full-stack+applications+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D)" alt="Typing SVG" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2500\&pause=800\&color=60A5FA\&center=true\&vCenter=true\&width=600\&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D)" alt="Typing SVG" />
 \</p>
 
 \<h3 align="center">Full-Stack Developer · React · Next.js · TypeScript · Node.js\</h3>
@@ -25,46 +25,25 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Developer focused on building and delivering real-world web applications using **React, Next.js, TypeScript, Node.js and modern database technologies**.
+I'm a Full-Stack Developer focused on building real-world web applications with **React, Next.js, TypeScript and backend technologies**.
 
-I enjoy taking ownership of products — from frontend development and backend logic to database integration, architecture, deployment and continuous improvement.
+I enjoy taking ownership of products — from planning and architecture to frontend and backend development, database integration, deployment and continuous improvement.
 
 Beyond writing code, I've led a team of developers and taught the next generation of programmers.
 
 - 🚀 Built and launched [CodeBilim](https://codebilim.com), an educational IT platform from scratch.
 - 👥 Led a team of **10 developers** as Frontend Team Lead at Edubot.
 - 🎓 Taught **180+ students** at Okurmen IT Academy.
-- 🧑‍🏫 Taught frontend development at IT-Adis.
+- 🧑‍🏫 Currently teaching frontend development at IT-Adis.
 - 🌱 Continuously improving my engineering skills and building products that solve real problems.
 
-**Currently focused on:** Full-Stack Engineering, scalable applications, backend architecture, database design and product development.
+**Currently focused on:** Full-Stack Engineering, scalable applications, software architecture and product development.
 
 ---
 
 ## ⚡ Engineering Highlights
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h1>10\</h1>
-&#x20;     \<b>Developers\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Team leadership\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h1>180+\</h1>
-&#x20;     \<b>Students\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Programming education\</sub>
-&#x20;   \</td>
-&#x20;   \<td align="center" width="33%">
-&#x20;     \<h1>01\</h1>
-&#x20;     \<b>Live Product\</b>
-&#x20;     \<br/>
-&#x20;     \<sub>Built independently\</sub>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+\<table>   \<tr>     \<td align="center" width="33%">       \<h1>10\</h1>       \<b>Developers\</b>       \<br/>       \<sub>Team leadership\</sub>     \</td>     \<td align="center" width="33%">       \<h1>180+\</h1>       \<b>Students\</b>       \<br/>       \<sub>Programming education\</sub>     \</td>     \<td align="center" width="33%">       \<h1>01\</h1>       \<b>Live Product\</b>       \<br/>       \<sub>Built independently\</sub>     \</td>   \</tr> \</table>
 
 ---
 
@@ -112,8 +91,7 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 ## 🧠 Engineering Mindset
 
 - **Ownership** — Taking responsibility from idea to production.
-- **Full-Stack Thinking** — Understanding how frontend, backend and databases work together.
-- **Architecture** — Building maintainable and scalable applications.
+- **Architecture** — Building maintainable applications.
 - **Problem Solving** — Understanding problems before choosing solutions.
 - **Leadership** — Helping teams collaborate and deliver results.
 - **Growth** — Learning through building, experimenting and reviewing.
@@ -122,14 +100,9 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Alisher004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Alisher004\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004\&layout=compact\&hide_border=true\&theme=transparent)" />
-\</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Alisher004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Alisher004\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://streak-stats.demolab.com?user=Alisher004&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=Alisher004\&hide_border=true\&theme=transparent)" />
-\</p>
+\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=Alisher004&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=Alisher004\&hide_border=true\&theme=transparent)" /> \</p>
 
 ---
 
