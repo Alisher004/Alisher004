@@ -1,8 +1,10 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090b,45:312e81,100:2563eb&text=ALISHER&fontColor=ffffff&fontSize=65&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descAlignY=58&descSize=15&animation=twinkling)
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D" alt="Typing SVG" />
 </p>
 
-<h3 align="center">Full-Stack Developer · React · Next.js · TypeScript · Node.js</h3>
+<h3 align="center">Full-Stack Developer · React · Next.js · TypeScript</h3>
 
 <p align="center">
   <a href="https://alisher-dev-seven.vercel.app/ru">
@@ -23,9 +25,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full-Stack Developer focused on building real-world web applications with **React, Next.js, TypeScript and backend technologies**.
+I'm a full-stack developer focused on building real-world web applications with **React, Next.js and TypeScript**.
 
-I enjoy taking ownership of products — from planning and architecture to frontend and backend development, database integration, deployment and continuous improvement.
+I enjoy taking ownership of products — from planning and architecture to development, deployment and continuous improvement.
 
 Beyond writing code, I've led a team of developers and taught the next generation of programmers.
 
@@ -90,14 +92,14 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 ## 🚀 Selected Projects
 
-| Project                                                 | Description                                                                      | Technologies                            |       Status      |
-| :------------------------------------------------------ | :------------------------------------------------------------------------------- | :-------------------------------------- | :---------------: |
-| [CodeBilim](https://codebilim.com)                      | Educational IT platform in Kyrgyz and Russian. Built and launched independently. | React, Vite, Firebase                   |      🟢 Live      |
-| [AdBook](https://adbook-mu.vercel.app)                  | Social network for book lovers with integrated PDF reading.                      | Next.js, TypeScript, PDF.js             | 🟡 In Development |
-| [Test Okurmen](https://test-okurmen.vercel.app)         | Online entrance testing platform with student and admin workflows.               | Next.js, TypeScript, Prisma, PostgreSQL |      🟢 Live      |
-| [TOUR](https://tour-three-phi.vercel.app)               | Travel agency platform with tour search.                                         | React, Vite, Firebase                   |      🟢 Live      |
-| [Online Shop](https://online-shop-beta-ecru.vercel.app) | Team-built e-commerce application.                                               | React, TypeScript, Vite                 |      🟢 Live      |
-| [Lovio](https://lovio-azure.vercel.app)                 | Interactive step-by-step digital greeting experience.                            | Next.js, TypeScript, Firebase           |      🟢 Live      |
+| Project | Description | Technologies | Status |
+|:---|:---|:---|:---:|
+| [CodeBilim](https://codebilim.com) | Educational IT platform in Kyrgyz and Russian. Built and launched independently. | React, Vite, Firebase | 🟢 Live |
+| [AdBook](https://adbook-mu.vercel.app) | Social network for book lovers with integrated PDF reading. | Next.js, TypeScript, PDF.js | 🟡 In Development |
+| [Test Okurmen](https://test-okurmen.vercel.app) | Online entrance testing platform with student and admin workflows. | Next.js, TypeScript, Prisma, PostgreSQL | 🟢 Live |
+| [TOUR](https://tour-three-phi.vercel.app) | Travel agency platform with tour search. | React, Vite, Firebase | 🟢 Live |
+| [Online Shop](https://online-shop-beta-ecru.vercel.app) | Team-built e-commerce application. | React, TypeScript, Vite | 🟢 Live |
+| [Lovio](https://lovio-azure.vercel.app) | Interactive step-by-step digital greeting experience. | Next.js, TypeScript, Firebase | 🟢 Live |
 
 <p align="center">
   <a href="https://alisher-dev-seven.vercel.app/ru">
@@ -132,7 +134,7 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 ## 🤝 Let's Connect
 
-I'm open to Full-Stack Developer opportunities, meaningful collaborations and challenging projects.
+I'm open to full-stack developer opportunities, meaningful collaborations and challenging projects.
 
 <p align="center">
   <a href="https://alisher-dev-seven.vercel.app/ru">
