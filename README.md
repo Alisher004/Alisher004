@@ -1,25 +1,23 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D" alt="Typing SVG" />
+</p>
 
+<h3 align="center">Full-Stack Developer · React · Next.js · TypeScript · Node.js</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=2500\&pause=800\&color=60A5FA\&center=true\&vCenter=true\&width=600\&lines=Building+digital+products+%F0%9F%9A%80;Crafting+experiences+with+React+%E2%9A%9B%EF%B8%8F;Turning+ideas+into+reality+%E2%9C%A8;Leading+teams+%26+sharing+knowledge+%F0%9F%A4%9D)" alt="Typing SVG" />
-\</p>
-
-\<h3 align="center">Full-Stack Developer · React · Next.js · TypeScript · Node.js\</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://alisher-dev-seven.vercel.app/ru](https://alisher-dev-seven.vercel.app/ru)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B8%D1%88%D0%B5%D1%80-%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D0%BE%D0%B2-79665032a](https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B8%D1%88%D0%B5%D1%80-%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D0%BE%D0%B2-79665032a)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://t.me/manasovi4](https://t.me/manasovi4)">
-&#x20;   \<img src="[https://img.shields.io/badge/TELEGRAM-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/TELEGRAM-Contact-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:alisermanasov00\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://alisher-dev-seven.vercel.app/ru">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B8%D1%88%D0%B5%D1%80-%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D0%BE%D0%B2-79665032a">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://t.me/manasovi4">
+    <img src="https://img.shields.io/badge/TELEGRAM-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="mailto:alisermanasov00@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -43,7 +41,28 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 ## ⚡ Engineering Highlights
 
-\<table>   \<tr>     \<td align="center" width="33%">       \<h1>10\</h1>       \<b>Developers\</b>       \<br/>       \<sub>Team leadership\</sub>     \</td>     \<td align="center" width="33%">       \<h1>180+\</h1>       \<b>Students\</b>       \<br/>       \<sub>Programming education\</sub>     \</td>     \<td align="center" width="33%">       \<h1>01\</h1>       \<b>Live Product\</b>       \<br/>       \<sub>Built independently\</sub>     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h1>10</h1>
+      <b>Developers</b>
+      <br/>
+      <sub>Team leadership</sub>
+    </td>
+    <td align="center" width="33%">
+      <h1>180+</h1>
+      <b>Students</b>
+      <br/>
+      <sub>Programming education</sub>
+    </td>
+    <td align="center" width="33%">
+      <h1>01</h1>
+      <b>Live Product</b>
+      <br/>
+      <sub>Built independently</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -51,21 +70,21 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 **Frontend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vue,sass,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vue,sass,vite)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vue,sass,vite" />
+</p>
 
 **Backend & Database**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres,prisma](https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres,prisma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres,prisma" />
+</p>
 
 **Tools & Workflow**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,vercel](https://skillicons.dev/icons?i=git,github,vscode,figma,vercel)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" />
+</p>
 
 ---
 
@@ -80,11 +99,11 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 | [Online Shop](https://online-shop-beta-ecru.vercel.app) | Team-built e-commerce application.                                               | React, TypeScript, Vite                 |      🟢 Live      |
 | [Lovio](https://lovio-azure.vercel.app)                 | Interactive step-by-step digital greeting experience.                            | Next.js, TypeScript, Firebase           |      🟢 Live      |
 
-\<p align="center">
-&#x20; \<a href="[https://alisher-dev-seven.vercel.app/ru](https://alisher-dev-seven.vercel.app/ru)">
-&#x20;   \<b>Explore all projects →\</b>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://alisher-dev-seven.vercel.app/ru">
+    <b>Explore all projects →</b>
+  </a>
+</p>
 
 ---
 
@@ -100,9 +119,14 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Alisher004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Alisher004\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alisher004&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alisher004&layout=compact&hide_border=true&theme=transparent" />
+</p>
 
-\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=Alisher004&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=Alisher004\&hide_border=true\&theme=transparent)" /> \</p>
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=Alisher004&hide_border=true&theme=transparent" />
+</p>
 
 ---
 
@@ -110,10 +134,19 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 
 I'm open to Full-Stack Developer opportunities, meaningful collaborations and challenging projects.
 
-\<p align="center">   \<a href="[https://alisher-dev-seven.vercel.app/ru](https://alisher-dev-seven.vercel.app/ru)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="mailto\:alisermanasov00\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20Talk-DC2626?style=for-the-badge&logo=gmail&logoColor=white" />   \</a> \</p>
+<p align="center">
+  <a href="https://alisher-dev-seven.vercel.app/ru">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:alisermanasov00@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20Talk-DC2626?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   \<i>"Build things that matter. Keep learning. Never stop creating."\</i> \</p>
+<p align="center">
+  <i>"Build things that matter. Keep learning. Never stop creating."</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2563eb,50:312e81,100:09090b&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=110\&color=0:2563eb,50:312e81,100:09090b\&section=footer)" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2563eb,50:312e81,100:09090b&section=footer" />
+</p>
