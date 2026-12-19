@@ -73,19 +73,29 @@ Beyond writing code, I've led a team of developers and taught the next generatio
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vue,sass,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,vue,sass,bootstrap,vite,npm" />
 </p>
 
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres,prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase,supabase,postgres,prisma,py" />
 </p>
 
 **Tools & Workflow**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman,docker,nginx" />
+</p>
+
+**Also**
+
+<p>
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
 ---
